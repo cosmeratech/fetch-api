@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Find GitHub Profile :</h1>
+
+        <div class="input-group">
+            <input type="text" id="usernameInput" placeholder="Enter GitHub Username"><br><br>
+        </div>
+
+        <button onclick="getUser()">Search User</button><br><br><br>
+
+        <div id="errorMessage" class="error-message">User not found</div>
+
+        <div class="profile-card" id="profileCard">
+            <img id="userImage" src="" alt="User Avatar"><br><br>
+            <h2 id="userNameDisplay"></h2>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+body {
+    font-family: 'VI Sau Dong Hoa', cursive;
+    background-color: #444444;
+    padding: 30px; 
+    text-align: center;
+}
+
+h2 {
+  color: #ffffff;
+}
+
+img {
+  width: 500px;
+  border-radius: 200%;
+}
